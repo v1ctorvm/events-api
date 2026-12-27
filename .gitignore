@@ -19,6 +19,8 @@ target/
 *.iml
 *.ipr
 
+docker-compose.yaml
+
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
